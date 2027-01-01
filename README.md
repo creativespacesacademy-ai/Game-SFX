@@ -9,7 +9,7 @@
 **Lewat git:**
 
 ```
-git clone https://github.com/creativespacesacademy-ai/Retro-Game-SFX.git
+git clone https://github.com/creativespacesacademy-ai/Game-SFX.git
 ```
 
 **Lewat Claude:** download `retro-game-sfx-kit.skill`, lalu tambahkan sebagai skill. Suaranya sudah ada di dalam file itu.
